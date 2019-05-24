@@ -1,6 +1,6 @@
 # Privacy Policy
 
-The iWallet (“**We**”; “**us**”; or “**our**”) are committed to
+The CocosPay (“**We**”; “**us**”; or “**our**”) are committed to
 protecting and respecting your privacy.
 
 This policy (together with our terms of use on our website
@@ -221,7 +221,7 @@ decision by the EU Commission, data is adequately protected by EU
 Commission approved standard contractual clauses, an appropriate Privacy
 Shield certification or a vendor's Processor Binding Corporate Rules. A
 copy of the relevant mechanism can be provided for your review on
-request to lucusfly260@gmail.com.
+request to chain@cocosbcx.io.
 
 Our Site may, from time to time, contain links to and from the websites
 of our partner networks, and affiliates. If you follow a link to any of
@@ -263,7 +263,7 @@ data) if we intend to use your data for such purposes or if we intend to
 disclose your information to any third party for such purposes. You can
 exercise your right to prevent such processing by checking certain boxes
 on the forms we use to collect your data. You can also exercise the
-right at any time by contacting us at lucusfly260@gmail.com.
+right at any time by contacting us at chain@cocosbcx.io.
 
 **Which entity is my data controller, and which affiliates might my data
 be shared with?**
@@ -366,5 +366,5 @@ policy.
 ## Contact
 
 Questions, comments and requests regarding this privacy policy are
-welcomed and should be addressed to lucusfly260@gmail.com or by writing
+welcomed and should be addressed to chain@cocosbcx.io or by writing
 to us.
