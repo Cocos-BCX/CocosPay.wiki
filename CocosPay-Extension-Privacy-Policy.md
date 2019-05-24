@@ -1,9 +1,9 @@
 # Privacy Policy
-The CocosPay (“We”; “us”; or “our”) are committed to protecting and respecting your privacy.  
+The CocosPay (“We”; “us”; or “our”) are committed to protecting and respecting your privacy.    
 This policy (together with our terms of use on our website https://github.com/Cocos-BCX/CocosPay (the “Site“) and any other documents referred to on it) sets out the basis on which any personal data we collect from you, or that you provide to us, will be processed by us. Please read the following carefully to understand our views and practices regarding your personal data and how we will treat it.  
 
-## What data do we collect from you?
-If you go to our Site or utilize other services, we may collect and process the following personal data about you:  
+## What data do we collect from you?  
+If you go to our Site or utilize other services, we may collect and process the following personal data about you:    
 1.Information you give us  
 
 This is information about you that you give us by filling in forms on our Site, filling in forms on the sites of third party vendors providing us with a service, or by speaking with us in person, corresponding with us by phone, e-mail or otherwise. It includes information you provide when you apply to attend one of the events that we host, attend one of the events that we host, apply for a job on our Site, ask to receive our newsletter, provide us with feedback on our tech and when you report a problem with our Site. The information you give us may include your name, address, e-mail address and phone number and job application information (e.g. your CV, education data, and picture).  
